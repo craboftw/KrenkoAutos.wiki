@@ -1,5 +1,3 @@
-# ADR: Interfaces de repositorio separadas para objetos y sus estados
-
 ## Contexto y declaración del problema
 
 Se ha observado que los objetos y sus estados comparten una misma interfaz de repositorio en el proyecto actual.
