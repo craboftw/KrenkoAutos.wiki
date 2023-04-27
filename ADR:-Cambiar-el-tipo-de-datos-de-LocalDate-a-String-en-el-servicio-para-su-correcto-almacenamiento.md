@@ -9,7 +9,7 @@ El servicio actual utiliza objetos de tipo LocalDate para manejar fechas. Sin em
 ## Decisión tomada
 Se ha decidido cambiar el tipo de datos de LocalDate a String en el servicio para su correcto almacenamiento.
 
-## Argumentos:
+## Argumentos
 
 - Jackson maneja nativamente Strings como tipo de datos, y convertir LocalDate a String es más fácil que utilizar una biblioteca adicional para manejar LocalDate.
 - El cambio se hace de manera eficiente y sin afectar el rendimiento del servicio.
